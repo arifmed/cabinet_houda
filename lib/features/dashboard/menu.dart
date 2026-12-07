@@ -18,7 +18,6 @@ class Menu extends StatefulWidget {
 class _MenuState extends State<Menu> {
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return
     // 1. The Main Floating Toolbar
     M3EHorizontalFloatingToolbar(
