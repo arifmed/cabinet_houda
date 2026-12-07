@@ -10,6 +10,9 @@ class ConsultationScreen extends StatefulWidget {
 class _ConsultationScreenState extends State<ConsultationScreen> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Column(children: [Text("Consultation")]));
+    return Scaffold(
+      appBar: AppBar(title: Text("Consultation")),
+      body: Column(children: [Text("Consultation")]),
+    );
   }
 }

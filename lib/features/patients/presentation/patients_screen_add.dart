@@ -10,6 +10,9 @@ class PatientsScreenAdd extends StatefulWidget {
 class _PatientsScreenAddState extends State<PatientsScreenAdd> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Column(children: [Text("Patients Add")]));
+    return Scaffold(
+      appBar: AppBar(title: Text("Ajouter Patient")),
+      body: Column(children: [Text("Ajouter Patient")]),
+    );
   }
 }

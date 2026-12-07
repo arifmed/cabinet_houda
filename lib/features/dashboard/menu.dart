@@ -38,7 +38,7 @@ class _MenuState extends State<Menu> {
         children: [
           IconButton(
             onPressed: () {
-              Navigator.pushReplacement(
+              Navigator.push(
                 context,
                 MaterialPageRoute(builder: (context) => const Dashboard()),
               );
@@ -71,7 +71,7 @@ class _MenuState extends State<Menu> {
           ),
           IconButton(
             onPressed: () {
-              Navigator.pushReplacement(
+              Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (context) => const ConsultationScreen(),
@@ -88,7 +88,7 @@ class _MenuState extends State<Menu> {
           ),
           IconButton(
             onPressed: () {
-              Navigator.pushReplacement(
+              Navigator.push(
                 context,
                 MaterialPageRoute(builder: (context) => const PatientsScreen()),
               );
