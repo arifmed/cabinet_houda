@@ -25,7 +25,6 @@ class _AllUserState extends State<AllUserScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final String baseUrl = ApiConstants.baseUrl;
     return Scaffold(
       appBar: AppBar(
         title: const Text('Utilisateurs du système'),
